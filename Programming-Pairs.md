@@ -8,3 +8,4 @@ From @pcuppernull:
 * Dianne, Yuki
 * Bryce, Max
 * Yongzhen, Hanning
+* Elisa, Jichun, Yi
